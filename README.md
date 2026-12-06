@@ -13,7 +13,7 @@ Sou um estudante de CS apaixonado pela interseção entre lógica e arte.
 
 - **Algoritmos:** Treinamento ativo em programação competitiva;
 - **Design & UI:** Interesse em criação de identidades visuais e interfaces;
-- **Atualmente:** Estudando Redes de Computadores, aprofundando meus conhecimentos em Lua e contribuindo para projetos pessoais.
+- **Atualmente:** Aprofundando meus conhecimentos em Lua e contribuindo para projetos pessoais.
 
 </td>
 <td width="30%" align="center" valign="middle">
