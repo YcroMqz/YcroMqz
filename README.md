@@ -7,13 +7,15 @@
 <tr>
 <td width="70%" valign="middle">
 
-**Ciência da Computação | Programação Competitiva | UI Design**
+**Ciência da Computação | Software Development | UI/UX Design**
 
 Sou um estudante de CS apaixonado pela interseção entre lógica e arte.
 
-- **Algoritmos:** Treinamento ativo em programação competitiva;
-- **Design & UI:** Interesse em criação de identidades visuais e interfaces;
-- **Atualmente:** Aprofundando meus conhecimentos em Lua e contribuindo para projetos pessoais.
+- Experiência com **Programação Competitiva**, resolução de problemas e algoritmos;
+- Desenvolvendo o **Walkmoon**, um player de música em Go com Bubble Tea;
+- Desenvolvendo, em colaboração, um aplicativo de morfologia matemática e contribuindo para uma biblioteca de Processamento Digital de Imagens;
+- Interessado em UI/UX Design, identidade visual e criação de interfaces;
+- Explorando o ecossistema Linux (Arch Linux) e aprofundando conhecimentos em Lua e Go.
 
 </td>
 <td width="30%" align="center" valign="middle">
